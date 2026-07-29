@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+*.env
+venv/
+__pypackages__/
+
+# Node
+node_modules/
+pnpm-lock.yaml
+yarn.lock
+package-lock.json
+/dist
+/.cache
+/*.log
+
+# VS Code
+.vscode/
+
+# Docker
+*.db
+*.sqlite
+**/docker-compose.override.yml
+
+# Build artifacts
+build/
+coverage/

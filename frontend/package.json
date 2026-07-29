@@ -1,0 +1,31 @@
+{
+  "name": "hospital-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint . --ext .js,.jsx,.ts,.tsx"
+  },
+  "dependencies": {
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "react-router-dom": "6.14.1",
+    "axios": "1.4.0",
+    "chart.js": "4.4.0",
+    "jwt-decode": "3.1.2",
+    "clsx": "1.2.1"
+  },
+  "devDependencies": {
+    "vite": "5.0.0",
+    "@vitejs/plugin-react": "4.0.0",
+    "tailwindcss": "3.4.4",
+    "postcss": "8.4.24",
+    "autoprefixer": "10.4.14",
+    "typescript": "5.6.2",
+    "@types/react": "18.3.3",
+    "@types/react-dom": "18.3.0",
+    "@types/node": "20.14.4"
+  }
+}
