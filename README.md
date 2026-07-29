@@ -106,7 +106,7 @@ http://localhost:8000/docs
 
 Artificial Intelligence & Machine Learning Student
 
-Rathinam Institution of Technology
+Visvesvaraya Technological University
 
 ## 📜 License
 
