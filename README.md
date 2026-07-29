@@ -1,75 +1,124 @@
 # 🏥 Hospital Maintenance & Management System
 
-A web-based Smart Hospital Maintenance & Management System developed using React, FastAPI, PostgreSQL, SQLAlchemy, Tailwind CSS, JWT Authentication, Chart.js, and Docker.
+A modern full-stack web application for managing hospital equipment, maintenance activities, inventory, work orders, technicians, and reports. The system helps hospitals reduce equipment downtime and improve maintenance efficiency through a centralized dashboard.
 
-## 📌 Project Overview
-
-This project helps hospitals efficiently manage equipment, maintenance activities, technicians, inventory, work orders, and reports through a centralized web application.
+---
 
 ## 🚀 Features
 
-- User Authentication (JWT)
-- Admin, Maintenance Manager, Technician & Staff Roles
-- Equipment & Asset Management
-- Preventive & Corrective Maintenance
-- Work Order Management
-- Complaint Management
-- Technician Management
-- Inventory Management
-- Dashboard with Charts & Analytics
-- Notifications
-- Export Reports (PDF/Excel)
-- Search, Filter & Pagination
-- Responsive UI
-- Dark/Light Mode Support
+- 🔐 Secure Login & User Registration
+- 👥 Role-Based Access (Admin, Manager, Technician, Staff)
+- 🏥 Dashboard with Hospital Analytics
+- 🩺 Equipment Management with QR Codes
+- 🛠 Preventive & Corrective Maintenance
+- 📋 Work Order Management
+- 📦 Inventory Management
+- 👨‍🔧 Technician Management
+- 🔔 Notifications & Alerts
+- 📊 Reports & Analytics
+- 🌙 Dark / Light Mode
+- 📱 Responsive User Interface
+
+---
 
 ## 🛠️ Tech Stack
 
-### Frontend
-- React.js
-- Tailwind CSS
-- Chart.js
+| Technology | Purpose |
+|------------|---------|
+| React.js | Frontend |
+| Tailwind CSS | UI Design |
+| FastAPI | Backend API |
+| PostgreSQL / SQLite | Database |
+| SQLAlchemy | ORM |
+| JWT | Authentication |
+| Chart.js | Dashboard Charts |
+| Docker | Deployment |
 
-### Backend
-- FastAPI
-- SQLAlchemy
-- JWT Authentication
+---
 
-### Database
-- PostgreSQL
+# 📸 Project Screenshots
 
-### DevOps
-- Docker
-- Docker Compose
+## Login Page
+
+![Login](screenshots/login.png)
+
+---
+
+## Registration Page
+
+![Register](screenshots/register.png)
+
+---
+
+## Dashboard
+
+![Dashboard](screenshots/dashboard.png)
+
+---
+
+## Equipment Management
+
+![Equipment](screenshots/equipment.png)
+
+---
+
+## Inventory Management
+
+![Inventory](screenshots/inventory.png)
+
+---
+
+## Work Orders
+
+![Work Orders](screenshots/workorders.png)
+
+---
 
 ## 📂 Project Structure
 
 ```
-Hospital-Maintenance-Management-System/
+Hospital-Maintenance-Management-System
 │
 ├── frontend/
+│   ├── src/
+│   ├── public/
+│   └── package.json
+│
 ├── backend/
-├── db/
+│   ├── app/
+│   ├── models/
+│   ├── routes/
+│   ├── database/
+│   └── requirements.txt
+│
+├── docker-compose.yml
 ├── README.md
-├── Dockerfile
-└── docker-compose.yml
+└── LICENSE
 ```
+
+---
 
 ## ⚙️ Installation
 
-### Using Docker
+### Clone Repository
 
 ```bash
-docker-compose up --build
+git clone https://github.com/adarshgowdacp321/Hospital-Maintenance-Management-System.git
 ```
 
 ### Backend
 
 ```bash
 cd backend
+
 python -m venv .venv
-.\.venv\Scripts\activate
+
+source .venv/bin/activate
+# Windows
+.venv\Scripts\activate
+
 pip install -r requirements.txt
+
 uvicorn main:app --reload
 ```
 
@@ -77,37 +126,48 @@ uvicorn main:app --reload
 
 ```bash
 cd frontend
+
 npm install
+
 npm run dev
 ```
 
-## 🌐 Application URLs
+---
 
-Frontend:
-http://localhost:3000
+## 🐳 Docker
 
-Backend:
-http://localhost:8000
+```bash
+docker-compose up --build
+```
 
-API Documentation:
-http://localhost:8000/docs
+---
 
-## 📊 Future Improvements
+## 🎯 Future Enhancements
 
-- AI-based predictive maintenance
-- Email & SMS notifications
-- QR Code equipment tracking
-- Mobile application
-- Cloud deployment
+- AI-based Predictive Maintenance
+- Email & SMS Notifications
+- Mobile Application
+- Cloud Deployment
+- IoT Sensor Integration
+- Advanced Analytics Dashboard
 
-## 👨‍💻 Developed By
+---
+
+## 👨‍💻 Author
 
 **Adarsh C P**
 
-Artificial Intelligence & Machine Learning Student
+B.E. Artificial Intelligence & Machine Learning
 
-Visvesvaraya Technological University
+Visvesvaraya Technological University 
 
-## 📜 License
+GitHub:
+https://github.com/adarshgowdacp321
 
-This project is developed for academic and educational purposes.
+---
+
+## ⭐ Support
+
+If you like this project, please consider giving it a ⭐ on GitHub.
+
+Thank you for visiting this repository!
