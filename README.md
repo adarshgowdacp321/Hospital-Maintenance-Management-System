@@ -1,3 +1,6 @@
+# Hospital-Maintenance-Management-System
+A web-based Smart Hospital Management System developed using React, FastAPI, and SQLite for equipment, maintenance, inventory, work order, technician, and report management.
+
 # Hospital Maintenance & Management System
 
 A full-stack hospital maintenance and asset management system built with React, Tailwind CSS, FastAPI, PostgreSQL, JWT authentication, SQLAlchemy, Chart.js, and Docker.
